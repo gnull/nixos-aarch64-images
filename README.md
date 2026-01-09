@@ -71,12 +71,16 @@ git+file:///home/user/git/nixos-aarch64-images
 | [Rock64][]                       | rock64        | Tested & works                                                                       |
 | [RockPro64][]                    | rockPro64     | Tested & works                                                                       |
 | [CM3588][]                       | cm3588NAS     | Tested & works                                                                       |
+| [OrangePi5][]                    | orangePi5     | Untested & should work (please provide feedback)                                     |
+| [OrangePi5Plus][]                | orangePi5Plus | Tested & works                                                                       |
 | [roc-pc-rk3399][]                | roc-pc-rk3399 | Untested & should work (please provide feedback)                                     |
 | [PinebookPro][]                  | pinebookPro   | [Untested, hopefully works?](https://github.com/Mic92/nixos-aarch64-images/issues/8) |
 
 [Rock64]: https://wiki.nixos.org/wiki/NixOS_on_ARM/PINE64_ROCK64
 [RockPro64]: https://wiki.nixos.org/wiki/NixOS_on_ARM/PINE64_ROCKPro64
 [CM3588]: https://wiki.friendlyelec.com/wiki/index.php/CM3588
+[OrangePi5]: https://wiki.nixos.org/wiki/NixOS_on_ARM/Orange_Pi_5
+[OrangePi5Plus]: https://wiki.nixos.org/wiki/NixOS_on_ARM/Orange_Pi_5_Plus
 [roc-pc-rk3399]: https://wiki.nixos.org/wiki/NixOS_on_ARM/Libre_Computer_ROC-RK3399-PC
 [PinebookPro]: https://wiki.nixos.org/wiki/NixOS_on_ARM/PINE64_Pinebook_Pro
 

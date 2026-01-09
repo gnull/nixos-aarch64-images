@@ -22,4 +22,6 @@ in {
   pinebookPro = rockchip aarch64Pkgs.ubootPinebookPro;
   rock4cPlus = rockchip aarch64Pkgs.ubootRock4CPlus;
   cm3588NAS = rockchip aarch64Pkgs.ubootCM3588NAS;
+  orangePi5 = rockchip aarch64Pkgs.ubootOrangePi5;
+  orangePi5Plus = rockchip aarch64Pkgs.ubootOrangePi5Plus;
 }
